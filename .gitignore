@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+AI/
+env/
+.venv/
+
+
+# Dataset
+data/
+*.zip
+*.tar.gz
+*.rar
+
+# Model weights (large files, >100MB)
+*.pt
+*.onnx
+*.pth
+
+# Ultralytics/YOLO runs folder
+runs/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
